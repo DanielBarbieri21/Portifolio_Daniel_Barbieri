@@ -69,3 +69,16 @@ Este projeto está pronto para ser publicado em qualquer plataforma que suporte 
 - [Vercel](https://vercel.com/) (recomendado pela integração otimizada com Next.js)
 - [Netlify](https://www.netlify.com/)
 
+---
+
+🛠️ **Software desenvolvido por Daniel Barbieri**  
+Engenheiro de Software | Full Stack Developer  
+
+Código construído com foco em eficiência, organização, escalabilidade e boas práticas de desenvolvimento.
+
+🌐 GitHub: https://github.com/DanielBarbieri21  
+💼 LinkedIn: https://www.linkedin.com/in/daniel-barbieri-4990462a/
+
+---
+
+
