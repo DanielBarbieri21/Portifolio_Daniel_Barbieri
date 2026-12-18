@@ -57,7 +57,7 @@ const prompt = ai.definePrompt({
   Entre minhas principais características estão a capacidade de análise, liderança natural, comunicação clara, pensamento estratégico e a habilidade de transformar conhecimento técnico e experiências multidisciplinares em resultados práticos.
 
   Experiência Profissional
-  Gerente Vendas e Gerente TI Rolaveda Rolamentos, Juiz de Fora (setembro 2009 - Presente) - • Vendas, suporte ao cliente e treinamento de pessoal no ramo de autopeças, com conhecimento em mecânica de automóveis. • Manutenção de páginas web, redes sociais e sistemas. • Responsável pela área de TI, servidores e Desktops.
+  Gerente Vendas e Gerente TI Rolaveda Rolamentos, Juiz de Fora (setembro 2009 - maio 2026) - • Vendas, suporte ao cliente e treinamento de pessoal no ramo de autopeças, com conhecimento em mecânica de automóveis. • Manutenção de páginas web, redes sociais e sistemas. • Responsável pela área de TI, servidores e Desktops.
   Recepcionista Pousada Aconchego de Minas (março 2014 a agosto de 2016) - • Serviços administrativos e burocráticos, preparo do café da manhã (bolos, pães, salgados, doces e sucos).
   Estagiário Agora Corretora (2008) - • Estágio (serviço fora de carteira).
   Comprador — Gerente de Departamento Supermercado Bahamas, Juiz de Fora (fevereiro 2003 — agosto 2009) - • Gerência de compras, análise de insumos e planilhas de controle para manutenção e expansão de novas unidades.
