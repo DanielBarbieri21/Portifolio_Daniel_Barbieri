@@ -64,7 +64,7 @@ export const experience = [
     {
         role: "Gerente Vendas e Gerente TI",
         company: "Rolaveda Rolamentos, Juiz de Fora",
-        period: "Setembro 2009 - Presente",
+        period: "Setembro 2009 - Maio 2026",
         description: [
             "Vendas, suporte ao cliente e treinamento de pessoal no ramo de autopeças, com conhecimento em mecânica de automóveis.",
             "Manutenção de páginas web, redes sociais e sistemas.",
